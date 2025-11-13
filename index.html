@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mohammed Faizan — Portfolio</title>
+    <meta name="description" content="Mohammed Faizan — DevOps / Junior SysAdmin / Python Developer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="brand">
+                <img src="assets/profile.jpg" alt="Faizan" class="avatar" onerror="this.style.display='none'">
+                <div>
+                    <h1>Mohammed Faizan</h1>
+                    <p class="sub">DevOps · Site Reliability · Python</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+        <section id="hero" class="hero container">
+            <div>
+                <h2>Hi — I'm <span class="accent">Faizan</span></h2>
+                <p>I build reliable systems, automate cloud workflows and write clean Python. Currently a Junior System
+                    Administrator at Adit. Looking for Cloud Support / DevOps roles.</p>
+                <div class="cta">
+                    <a href="#projects" class="btn">See my work</a>
+                    <a href="/resume.pdf" class="btn ghost" target="_blank">Resume</a>
+                </div>
+            </div>
+            <img src="assets/hero-illustration.svg" alt="Illustration" class="hero-ill"
+                onerror="this.style.display='none'">
+        </section>
+
+
+        <section id="about" class="container card">
+            <h3>About me</h3>
+            <p>I am a motivated Systems Administrator and Python developer with hands-on experience in Linux,
+                automation, CI/CD and basic cloud administration (Azure/AWS). I enjoy improving reliability and speeding
+                up delivery with tooling and scripts.</p>
+        </section>
+
+
+        <section id="projects" class="container">
+            <h3>Selected Projects</h3>
+            <div class="grid">
+                <article class="project">
+                    <h4>Inventory Management System</h4>
+                    <p>Worked on backend automation, monitoring, and deployment flows.</p>
+                    <p class="tags">Python · Django · Docker</p>
+                </article>
+
+
+                <article class="project">
+                    <h4>E‑commerce Prototype</h4>
+                    <p>Frontend & API for an online store prototype.</p>
+                    <p class="tags">Django · REST · HTML/CSS</p>
+                </article>
+
+
+                <article class="project">
+                    <h4>Smart PG Platform</h4>
+                    <p>Complete prototype with booking and admin flows.</p>
+                    <p class="tags">Python · Django · PostgreSQL</p>
+                </article>
+            </div>
+        </section>
+
+
+        <section id="skills" class="container card">
+            <h3>Skills</h3>
+            <ul class="skills">
+                <li>Linux / Bash</li>
+                <li>Python / Django</li>
+                <li>CI/CD (Git, GitHub Actions)</li>
+                <li>AWS basics (S3, EC2, CloudFront)</li>
+                <li>Monitoring & Logging</li>
+            </ul>
+        </section>
+
+
+        <section id="contact" class="container card">
+            <h3>Contact</h3>
+            <p>Email: <a href="mailto:md.faizaan.1999@gmail.com">md.faizaan.1999@gmail.com</a></p>
+            <p>Phone: +91 8005709068</p>
+            <form id="contactForm" class="contact-form" onsubmit="handleContact(event)">
+                <input type="text" id="name" placeholder="Your name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <textarea id="message" placeholder="Message" rows="4" required></textarea>
+                <button type="submit" class="btn">Send</button>
+                <p id="formStatus" class="muted"></p>
+            </form>
+        </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© ${new Date().getFullYear()} Mohammed Faizan — Built with ❤️</p>
+            <div class="footer-links">
+                <a href="https://github.com/md-faizan-repo" target="_blank">GitHub</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
