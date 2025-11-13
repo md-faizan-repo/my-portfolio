@@ -15,3 +15,5 @@ my-portfolio/
 └── .github/
     └── workflows/
         └── deploy.yml
+
+https://roadmap.sh/projects/github-actions-deployment-workflow
